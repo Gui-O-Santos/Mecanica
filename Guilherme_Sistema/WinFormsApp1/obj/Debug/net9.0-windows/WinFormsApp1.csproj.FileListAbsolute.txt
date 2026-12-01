@@ -1,0 +1,16 @@
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.frmLogin.resources
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+D:\ETEC\DS\17-11\Guilherme_Sistema\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
